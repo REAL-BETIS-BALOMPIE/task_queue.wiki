@@ -1,5 +1,3 @@
-# Task Queue
-
 Task Queue es un paquete independiente del resto de la aplicación. Consiste en un gestor de colas para tareas de Celery. Estas se podrán añadir a las colas, reordenar, programar, lanzar manualmente... 
 
 ## Features
